@@ -1,0 +1,310 @@
+body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #222;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .gastronomia-container {
+  text-align: center; /* centra todo lo dentro horizontalmente */
+  margin-top: 10px; /* separación del encabezado */
+}
+
+.gastronomia-container h2 {
+    color: #134285; /* color azul */
+    font-size: 2.5rem; /* letras un poco grandes */
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+
+        /* ENCABEZADO QUE OCUPA TODO ARRIBA */
+.encabezado {
+    background: linear-gradient(90deg, rgba(0, 29, 117, 0.842), rgba(0, 6, 90, 0.753));
+    height: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+}
+
+.logo-encabezado {
+    width: 299px;
+    height: auto;
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.4));
+    transition: transform 0.10s ease;
+    order: 1;
+    padding-top: 20px;
+}
+
+.menu-encabezado {
+    display: flex;
+    align-items: center;
+    order: 3;
+    height: 100%;
+    margin-right: 90px;
+    
+}
+
+.menu-encabezado ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    align-items: center;
+}
+
+.menu-encabezado li {
+    position: relative;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.6rem; 
+    transition: color 0.3s;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.menu-encabezado li:hover {
+    color: #ffd700;
+}
+
+
+.icono-menu {
+    width: 38px;
+    height: 28px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+
+.info-hover {
+    position: absolute;
+    top: 140%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    width: 220px;
+    background: rgba(255,255,255,0.97);
+    color: #333;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 10;
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+.menu-encabezado li:hover .info-hover {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+}
+        
+        /* Contenedor total */
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+        /* Ocultar radios */
+        input[type="radio"] {
+            display: none;
+        }
+        /* Sidebar */
+        .sidebar {
+            width: 230px;
+            background: #134285;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: stretch;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .sidebar label {
+            background: #0055aa;
+            color: #fff;
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 15px 10px;
+            border-radius: 8px;
+            margin: 10px 0;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .sidebar label:hover {
+            background: #0070e0;
+        }
+        /* Zona derecha */
+        .content {
+            flex: 1;
+            background: #fff;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Panel */
+        .panel {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        .panel.active {
+            display: flex;
+        }
+        /* Carrusel y texto lado a lado */
+        .carousel {
+            flex: 0 0 55%;
+            position: relative;
+            max-height: 400px;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        .carousel img {
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px
+        }
+        .carousel img.active {
+            opacity: 1;
+            position: relative;
+        }
+        .info {
+            flex: 1;
+            background: #eef3fa;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .info h2 {
+            margin-top: 0;
+            color: #134285;
+            font-weight: 700;
+        }
+        .info p {
+            line-height: 1.6;
+            font-size: 1.2rem;
+            text-align: left;
+}
+
+        
+
+        .footer {
+            position: relative;
+            background: #272f83;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem 1rem 1rem;
+            margin-top: 1rem;
+            border-radius: 1.5rem 1.5rem 0 0;
+        }
+        .footer-content h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+            color: #ffd700;
+            font-family: 'Montserrat', Arial, sans-serif;
+        }
+        .footer-content p {
+            margin: 0.2rem 0;
+            color: #e3e3e3;
+        }
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+        .footer-links li {
+            display: inline;
+            margin: 0 10px;
+        }
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover {
+            color: #ffd700;
+            text-decoration: underline;
+        }
+        /* Icono casita en footer */
+        .logo-caja {
+            position: absolute;
+            left: 15px;
+            bottom: 15px;
+            width: 40px;
+            height: 40px;
+            display: block;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .logo-caja img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .logo-caja:hover {
+            opacity: 0.8;
+        }
+        /* Eliminar márgenes y paddings de html y body para evitar espacios en blanco */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* Contenedor principal, ajustar un poco margen para separar del encabezado */
+.container {
+    margin-top: 80px; /* o menos si quieres */
+    height: calc(100vh - 175px - 100px); /* alto total menos encabezado y pie */
+    display: flex;
+    overflow: hidden;
+}
+
+/* Ajusta este para que no haya padding o margen extra */
+.content {
+    margin-top: 0;
+    padding-top: 0;
+    height: 100%;
+    overflow-y: auto; /* para scroll interno si es necesario */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Si tu sidebar tiene margen o padding, elimínalos */
+.sidebar {
+    margin-top: 0;
+    padding-top: 0;
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Salvador</title>
+    <link rel="stylesheet" href="plaza.css">
+</head>
+<body>
+
+
+    <header class="encabezado">
+    <img 
+        src="salcorazon.png" 
+        alt="Logo El Salvador" 
+        class="logo-encabezado" />
+
+    <nav class="menu-encabezado">
+    <ul>
+        <li>
+            <img src="https://png.pngtree.com/png-clipart/20231104/original/pngtree-el-salvador-flag-with-vector-stock-png-image_13505030.png" alt="Logo Historia" class="icono-menu" /> Historia
+            <div class="info-hover">
+                Descubre los eventos, personajes y tradiciones que han moldeado el Centro Histórico de El Salvador a lo largo de los siglos
+            </div>
+        </li>
+        <li>
+            <img src="https://academiagastronomia.com/wp-content/uploads/2024/04/Logo-1.png" alt="Logo Gastronomía" class="icono-menu" /> Gastronomía
+            <div class="info-hover">
+                Disfruta de los sabores auténticos de El Salvador en el Centro Histórico, donde la tradición y la creatividad culinaria se combinan para ofrecerte platillos que te encantarán.
+            </div>
+        </li>
+        <li>
+            <img src="https://static.vecteezy.com/system/resources/previews/016/017/119/non_2x/current-location-logo-world-map-location-logo-sign-map-graphic-free-png.png" alt="Logo Lugares" class="icono-menu" /> Lugares
+            <div class="info-hover">
+                Explora los sitios más emblemáticos y llenos de historia en el Centro Histórico, desde plazas y museos hasta calles y edificios que cuentan la esencia de nuestra cultura
+            </div>
+        </li>
+        <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/3897/3897795.png" alt="Logo Recorrido" class="icono-menu" /> Recorrido
+            <div class="info-hover">
+                Recorre rutas fascinantes que te sumergen en la historia y el encanto del Centro Histórico, con paseos guiados o por tu cuenta que te mostrarán cada rincón memorable.
+            </div>
+        </li>
+    </ul>
+    </nav>
+</header>
+
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+        <img 
+            src="https://www.contrapunto.com.sv/wp-content/uploads/2024/06/centro-historico-de-san-salvador.jpg" 
+            alt="El Salvador Rainy Night" 
+            class="imagen-principal"
+        >
+    </div>
+
+    <!-- Título debajo de la imagen -->
+    <h2 class="titulo-azul">
+        CENTRO HISTÓRICO
+    </h2>
+
+    <div class="carrusel">
+        <div class="slides">
+            <img src="https://diarioelsalvador.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-09-at-6.36.52-PM.jpeg" class="slide">
+            <img src="https://lapagina.com.sv/wp-content/uploads/2024/12/centro-historico3.jpg" class="slide">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCiUNttTDJh0ZhfBvvXXhfkAf3bFxjrPBX9csnfOllpK7ugioR-D25kNOYjkH7OcQyHK-nBQL6NzPyi-_mAYBEHXm3B-T-yvO4JRKIu1XoI22PCRUITQjpO3sYo76Gv-tt6PbOPUTK4v0u_pDcca5ewuDNM7JUMUqcZQjDcImmx_LPl3jNtyY7texofjM/s1536/binaes.jpeg" class="slide">
+            <img src="https://siempretur.com/media/com_jbusinessdirectory/pictures/companies/340/pal.jpg" class="slide">
+            <img src="https://ultimahora.sv/wp-content/uploads/2016/09/752528f7e473d94587257358fa6aedac_L.jpg" class="slide">
+            <img src="https://diarioelsalvador.com/wp-content/uploads/2023/04/1280px-Plaza-libertad-san-salvador-e1655946254640-1-1-1.png" class="slide">
+        </div>
+        <!-- Miniaturas -->
+        <div class="miniaturas">
+            <img src="https://diarioelsalvador.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-09-at-6.36.52-PM.jpeg" class="thumb" data-index="0">
+            <img src="https://lapagina.com.sv/wp-content/uploads/2024/12/centro-historico3.jpg" class="thumb" data-index="1">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCiUNttTDJh0ZhfBvvXXhfkAf3bFxjrPBX9csnfOllpK7ugioR-D25kNOYjkH7OcQyHK-nBQL6NzPyi-_mAYBEHXm3B-T-yvO4JRKIu1XoI22PCRUITQjpO3sYo76Gv-tt6PbOPUTK4v0u_pDcca5ewuDNM7JUMUqcZQjDcImmx_LPl3jNtyY7texofjM/s1536/binaes.jpeg" class="thumb" data-index="2">
+            <img src="https://siempretur.com/media/com_jbusinessdirectory/pictures/companies/340/pal.jpg" class="thumb" data-index="3">
+            <img src="https://ultimahora.sv/wp-content/uploads/2016/09/752528f7e473d94587257358fa6aedac_L.jpg" class="thumb" data-index="4">
+            <img src="https://diarioelsalvador.com/wp-content/uploads/2023/04/1280px-Plaza-libertad-san-salvador-e1655946254640-1-1-1.png" class="thumb" data-index="5">
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const thumbs = document.querySelectorAll('.thumb');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.style.transform = `translateX(${100 * (i - index)}%)`;
+            });
+        }
+
+        thumbs.forEach(thumb => {
+            thumb.addEventListener('click', () => {
+                currentIndex = parseInt(thumb.dataset.index);
+                showSlide(currentIndex);
+            });
+        });
+
+
+        showSlide(currentIndex);
+    </script>
+
+    <footer class="footer">
+<a href="centro.html" class="logo-caja" title="Ir a página principal">
+    <img src="https://static.vecteezy.com/system/resources/previews/013/743/627/non_2x/white-house-icon-png.png" alt="Casa" />
+</a>
+<div class="footer-content">
+    <h3>El Salvador</h3>
+    <p>© 2025 Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:info@elsalvador.com">info@elsalvador.com</a> | Tel: (503) 1234-5678</p>
+    <ul class="footer-links">
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#">Sobre Nosotros</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Contacto</a></li>
+    </ul>
+</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: #f9f9f9;
+color: #333;
+line-height: 1.6;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+header {
+padding: 2rem 1rem;
+background: #004080;
+color: white;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0, 64, 128, 0.3);
+}
+
+header .logo img {
+border-radius: 50%;
+box-shadow: 0 2px 8px rgba(124, 124, 124, 0.27);
+margin-bottom: 1rem;
+width: 60px;
+}
+
+header h1 {
+margin: 0;
+font-size: 2.5rem;
+letter-spacing: 1.2px;
+}
+
+header p.intro {
+max-width: 700px;
+margin: 0.5rem auto 0;
+font-size: 1.1rem;
+color: #d0d7e1;
+}
+
+main {
+flex-grow: 1;
+padding: 2rem 1rem 4rem;
+max-width: 1200px;
+margin: 0 auto;
+width: 100%;
+}
+
+
+.galeria {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 24px;
+margin-bottom: 48px;
+}
+
+.galeria img {
+width: 280px;
+height: 180px;
+object-fit: cover;
+border-radius: 12px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+.galeria img:hover {
+transform: scale(1.05);
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+
+@media (max-width: 768px) {
+.galeria img {
+    width: 90vw;
+    height: auto;
+}
+}
+body, html {
+overflow-x: hidden; 
+margin: 0;
+padding: 0;
+width: 100vw;
+}
+
+.footer {
+    position: relative;
+    background: linear-gradient(90deg, rgba(0, 29, 117, 0.842), rgba(0, 6, 90, 0.753));
+    color: var(--blanco);
+    text-align: center;
+    padding: 2rem 1rem 1rem 1rem;
+    margin-top: 3rem;
+    border-radius: 1.5rem 1.5rem 0 0;
+}
+
+.footer-content h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+    color: var(--dorado);
+}
+
+.footer-content p {
+    margin: 0.2rem 0;
+    color: #e3e3e3;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.footer-links li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.footer-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.logo-caja {
+    position: absolute;
+    left: 15px;
+    bottom: 25px;
+    width: 40px;
+    height: 40px;
+    display: block;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.logo-caja img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.logo-caja:hover {
+    opacity: 0.8;
+}

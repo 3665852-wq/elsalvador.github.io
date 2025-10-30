@@ -1,0 +1,268 @@
+:root {
+--azul-oscuro: #1a237e;
+--blanco: #ffffff;
+--gris-claro: #f4f6fb;
+--gris-texto: #333a44;
+--dorado: #ffd700;
+}
+
+body {
+background: var(--gris-claro);
+margin: 0;
+font-family: 'Segoe UI', Arial, sans-serif;
+color: var(--gris-texto);
+}
+
+.encabezado {
+    background: linear-gradient(90deg, rgba(0, 29, 117, 0.842), rgba(0, 6, 90, 0.753));
+    height: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+}
+
+.logo-encabezado {
+    width: 299px;
+    height: auto;
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.4));
+    transition: transform 0.10s ease;
+    order: 1;
+    padding-top: 20px;
+}
+
+.menu-encabezado {
+    display: flex;
+    align-items: center;
+    order: 3;
+    height: 100%;
+    margin-right: 90px;
+    
+}
+
+.menu-encabezado ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    align-items: center;
+}
+
+.menu-encabezado li {
+    position: relative;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.6rem; 
+    transition: color 0.3s;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.menu-encabezado li:hover {
+    color: #ffd700;
+}
+
+
+.icono-menu {
+    width: 38px;
+    height: 28px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+
+.info-hover {
+    text-align: center;
+    position: absolute;
+    top: 140%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    width: 220px;
+    background: rgba(255,255,255,0.97);
+    color: #333;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 10;
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+.menu-encabezado li:hover .info-hover {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+}
+
+
+
+.seccion-carrusel {
+margin: 2rem auto 4rem auto;
+max-width: 1100px;
+}
+
+.contenedor-carrusel {
+display: flex;
+gap: 20px;
+}
+
+.carrusel {
+width: 60%;
+height: 320px;
+overflow: hidden;
+position: relative;
+}
+
+.carrusel img {
+width: 100%;
+height: 320px;
+object-fit: cover;
+position: absolute;
+opacity: 0;
+animation-name: fade;
+animation-duration: 20s;
+animation-iteration-count: infinite;
+}
+
+.carrusel img:nth-child(1) {
+animation-delay: 0s;
+}
+.carrusel img:nth-child(2) {
+animation-delay: 5s;
+}
+.carrusel img:nth-child(3) {
+animation-delay: 10s;
+}
+.carrusel img:nth-child(4) {
+animation-delay: 15s;
+}
+
+@keyframes fade {
+0% {
+    opacity: 0;
+}
+5% {
+    opacity: 1;
+}
+25% {
+    opacity: 1;
+}
+30% {
+    opacity: 0;
+}
+100% {
+    opacity: 0;
+}
+}
+
+.direccion-cuadro {
+width: 35%;
+background: var(--blanco);
+padding: 1.5rem;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+color: #333;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.direccion-cuadro h3 {
+margin-top: 0;
+margin-bottom: 10px;
+color: var(--azul-oscuro);
+}
+
+/* Footer styles */
+.footer {
+position: relative;
+background: var(--azul-oscuro);
+color: var(--blanco);
+text-align: center;
+padding: 2rem 1rem 1rem 1rem;
+margin-top: 3rem;
+border-radius: 1.5rem 1.5rem 0 0;
+box-shadow: 0 -4px 10px rgba(0, 64, 128, 0.3);
+}
+
+.logo-caja {
+position: absolute;
+left: 15px;
+bottom: 15px;
+width: 40px;
+height: 40px;
+display: block;
+cursor: pointer;
+transition: opacity 0.3s;
+}
+
+.logo-caja img {
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+
+.logo-caja:hover {
+opacity: 0.8;
+}
+
+.footer-content h3 {
+margin-bottom: 0.5rem;
+font-size: 1.3rem;
+color: var(--dorado);
+font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.footer-content p {
+margin: 0.2rem 0;
+color: #e3e3e3;
+}
+
+.footer-links {
+list-style: none;
+padding: 0;
+margin-top: 1rem;
+}
+
+.footer-links li {
+display: inline;
+margin: 0 10px;
+}
+
+.footer-links a {
+color: var(--blanco);
+text-decoration: none;
+font-weight: 600;
+transition: color 0.2s;
+}
+
+.footer-links a:hover {
+color: var(--dorado);
+text-decoration: underline;
+}
+/* Evitar scroll circular o inestable */
+html, body {
+  overflow-x: hidden;  /* Evita scroll horizontal que puede generar movimiento extraño */
+  scroll-behavior: smooth; /* Scroll suave y lineal */
+  overscroll-behavior: contain; /* Evita rebotes o scroll "elástico" */
+}
+
+/* Deshabilita transformaciones rotativas o movimientos circulares */
+* {
+transform: none !important;
+transition: none !important;
+}
+
+
